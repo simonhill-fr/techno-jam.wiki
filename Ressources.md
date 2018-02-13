@@ -5,3 +5,6 @@
 
 ### Référence
 * https://developer.mozilla.org/fr/docs/Web/API/Web_Audio_API
+
+### Librairies
+* https://alemangui.github.io/pizzicato/
