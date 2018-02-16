@@ -1,3 +1,5 @@
-[Welcome!](Techno-Jam-Session-#1-:-WEB-AUDIO-API)
+[Home](home)
+
+[Session #1 : Web Audio Api](web-audio-api)
 
 [Ressources](Ressources)
