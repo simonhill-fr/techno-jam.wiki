@@ -1,5 +1,7 @@
 ### Hackpad partage de ressources et documentation : 
 http://bit.ly/2EnLXl4
+-
+Vérifier que son navigateur prend en charge la Web Audio API : https://caniuse.com/#feat=audio-api
 
 ### Tutoriels
 * https://code.tutsplus.com/tutorials/the-web-audio-api-what-is-it--cms-23735
@@ -8,6 +10,8 @@ http://bit.ly/2EnLXl4
 
 ### Référence
 * https://developer.mozilla.org/fr/docs/Web/API/Web_Audio_API
+
+***
 
 ### Librairies
 * https://alemangui.github.io/pizzicato/
