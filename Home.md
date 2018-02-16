@@ -1,7 +1,8 @@
-Les Techno Jams sont des challenges réguliers et suivis pour apprendre ensemble un langage de programmation dédié à l’audio ou la création musicale, tout en documentant le processus afin de réaliser des guides à l’usage de la communauté. Quatre rendez-vous par techno, placés sous la thématique d’un challenge court et motivant. Le dernier RDV est clôturé par une Jam avec tous les projets qui auront été réalisés, c’est la fameuse Techno Jam !
+## 🎶 UNE TECHNO JAM ?
 
-### 🎶 POURQUOI FAIRE UNE TECHNO JAM ?
+Les Techno Jams sont des challenges réguliers et suivis pour apprendre ensemble un langage de programmation dédié à l’audio ou la création musicale, tout en documentant le processus afin de réaliser des guides à l’usage de la communauté. Quatre rendez-vous par techno, placés sous la thématique d’un challenge court et motivant. Chaque RDV est clôturé par une Jam avec tous les projets qui auront été réalisés, c’est la fameuse Techno Jam !
 
-Profiter de l'énergie collective pour apprendre un langage de programmation par la méthode du peer learning Learn By Doing : apprendre en réalisant un projet concret Rencontrer des gens qui partagent nos centres d'intérêt dans l’audio, la musique et la programmation Documenter notre progression et faire grandir la communauté
+🥁 Profiter de l'énergie collective pour apprendre un langage de programmation par la méthode du peer learning Learn By Doing : apprendre en réalisant un projet concret Rencontrer des gens qui partagent nos centres d'intérêt dans l’audio, la musique et la programmation Documenter notre progression et faire grandir la communauté
 
-La première session a lieu à [la Paillasse](http://lapaillasse.org) le samedi 17 février 2018 : toutes les infos [ici](web-audio-api).
+### Session #1 : la Web Audio API - 
+Cette première session a lieu à [la Paillasse](http://lapaillasse.org) le samedi 17 février 2018 : toutes les infos [ici](web-audio-api).
