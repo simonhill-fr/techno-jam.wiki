@@ -13,7 +13,8 @@ Pour vérifier que votre navigateur prend en charge la Web Audio API : https://c
 * https://developer.mozilla.org/fr/docs/Web/API/Web_Audio_API
 
 ### outils
-* environnement de dev : https://codepen.io/
+* environnement de dev en ligne : https://codepen.io/ ou https://jsfiddle.net/
+* environnement local : [Atom](https://atom.io/) et [FirefoxDevelopperEdition](https://www.mozilla.org/fr/firefox/developer/)
 
 ***
 ## Pour aller plus loin
