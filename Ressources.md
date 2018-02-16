@@ -11,3 +11,5 @@ http://bit.ly/2EnLXl4
 
 ### Librairies
 * https://alemangui.github.io/pizzicato/
+
+* Voir aussi un ensemble de ressources ici : https://github.com/alemangui/web-audio-resources
