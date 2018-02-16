@@ -12,10 +12,16 @@ Un synthé simple, une boite à rythme, et un step sequencer.
 📆 DÉROULÉ D'UN CHALLENGE :
 
 10h00 : accueil, présentation du challenge
+
 10h30 : installation et travail en groupes
+
 13h - 14h : pause déjeuner libre
+
 14H - 14H30 : point rapide sur l’avancée de chacun - redéfinition éventuelle des objectifs
+
 14H30 - 19H : travail en groupes
+
 19H - 00H : apéro, diner libre et ⚡️TECHNO JAM ⚡️
+
 
 **********
