@@ -5,6 +5,7 @@ Pour cette première Techno Jam, nous nous retrouvons à La Paillasse pour nous 
 👩‍🎨 CE QUE NOUS ALLONS CRÉER :
 
 Pour cette première session nous allons construire un synthétiseur simple. 
+* [accéder aux ressources](Ressources)
 
 -----
 
