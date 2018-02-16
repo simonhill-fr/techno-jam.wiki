@@ -1,4 +1,4 @@
-### Hackpad partage de ressources et documentation : http://bit.ly/2EnLXl4
+### Partage de ressources et documentation : http://bit.ly/2EnLXl4
 
 ***
 ## Starter Kit
