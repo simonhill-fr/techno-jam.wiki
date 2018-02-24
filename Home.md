@@ -4,5 +4,9 @@ Les Techno Jams sont des challenges réguliers et suivis pour apprendre ensemble
 
 🥁 Profiter de l'énergie collective pour apprendre un langage de programmation par la méthode du peer learning Learn By Doing : apprendre en réalisant un projet concret Rencontrer des gens qui partagent nos centres d'intérêt dans l’audio, la musique et la programmation Documenter notre progression et faire grandir la communauté
 
-### Session #1 : la Web Audio API
-Cette première session a lieu à [la Paillasse](http://lapaillasse.org) le samedi 17 février 2018 : toutes les infos [ici](web-audio-api).
+## la Web Audio API
+### Session #1
+Cette première session a eu lieu à [la Paillasse](http://lapaillasse.org) le samedi 17 février 2018 : toutes les infos [ici](web-audio-api).
+
+### Session #2
+le samedi 3 mars 2018
