@@ -9,4 +9,4 @@ Les Techno Jams sont des challenges réguliers et suivis pour apprendre ensemble
 Cette première session a eu lieu à [la Paillasse](http://lapaillasse.org) le samedi 17 février 2018 : toutes les infos [ici](web-audio-api).
 
 ### Session #2
-le samedi 3 mars 2018
+le samedi 3 mars 2018. Rdv 10h à la Paillasse !
